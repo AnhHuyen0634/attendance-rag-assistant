@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Data / Confidential files
+data/faiss_index.bin
+data/chunks.pkl
+data/*.pdf
+data/*.xlsx
+data/*.csv
+
+# Logs
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
